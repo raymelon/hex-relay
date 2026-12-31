@@ -1,0 +1,75 @@
+@device 1000x700
+@look clean dark
+@accent cyan
+@title "Hex Relay - Icon style"
+@flow saved preview-a
+
+screen saved "Vortex saved"
+  stack pad=24 gap=10
+    h1 "Tray icon style"
+    text "Choose a style to preview it live; Save keeps it, Cancel restores the saved style."
+    grid cols=3 gap=12
+      card
+        stack pad=14 gap=8
+          row justify=between
+            h2 "Vortex"
+            badge "✓ saved" tone=good
+          text "Silver Vortex swirl with a status-colored dot."
+          text "● running / green status" tone=good
+          text "mock tray: 32/24/16 px"
+          text "enlarged preview"
+      card
+        stack pad=14 gap=8
+          h2 "A - Colored glyph"
+          text "Whole Hex glyph tinted with the status color."
+          text "⬢ running / green status" tone=good
+          text "mock tray: 32/24/16 px"
+          text "enlarged preview"
+      card
+        stack pad=14 gap=8
+          h2 "B - Original glyph + status dot"
+          text "Original Hex glyph kept; a small status dot shows the state."
+          text "⬢● original glyph + green dot" tone=good
+          text "mock tray: 32/24/16 px"
+          text "enlarged preview"
+    text "Previews use running/green status; actual tray follows live status. Vortex is default; A and B keep the original Hex glyph."
+    row gap=10 justify=end
+      button "Cancel"
+      button "Save" primary
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen preview-a "Preview A - Colored glyph"
+  stack pad=24 gap=10
+    h1 "Tray icon style"
+    text "Choose a style to preview it live; Save keeps it, Cancel restores the saved style."
+    grid cols=3 gap=12
+      card
+        stack pad=14 gap=8
+          row justify=between
+            h2 "Vortex"
+            text "saved"
+          text "Silver Vortex swirl with a status-colored dot."
+          text "● running / green status" tone=good
+          text "mock tray: 32/24/16 px"
+          text "enlarged preview"
+      card
+        stack pad=14 gap=8
+          row justify=between
+            h2 "A - Colored glyph"
+            badge "✓ selected preview" tone=good
+          text "Whole Hex glyph tinted with the status color."
+          text "⬢ running / green status" tone=good
+          text "mock tray: 32/24/16 px"
+          text "enlarged preview"
+      card
+        stack pad=14 gap=8
+          h2 "B - Original glyph + status dot"
+          text "Original Hex glyph kept; a small status dot shows the state."
+          text "⬢● original glyph + green dot" tone=good
+          text "mock tray: 32/24/16 px"
+          text "enlarged preview"
+    text "Previews use running/green status; actual tray follows live status. Vortex is default; A and B keep the original Hex glyph."
+    row gap=10 justify=end
+      button "Cancel"
+      button "Save" primary
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted

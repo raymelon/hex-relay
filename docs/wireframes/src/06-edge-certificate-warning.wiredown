@@ -1,0 +1,26 @@
+@device 760x540
+@look clean
+@accent cyan
+@title "Edge certificate warning"
+@flow warning advanced
+
+screen warning "Privacy warning"
+  stack pad=28 gap=12
+    h1 "Your connection isn't private"
+    text "Attackers might be trying to steal your information from <host> (for example, passwords, messages, or credit cards)."
+    text "NET::ERR_CERT_AUTHORITY_INVALID"
+    link "Advanced"
+    button "Back to safety" primary
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen advanced "Advanced expanded"
+  stack pad=28 gap=12
+    h1 "Your connection isn't private"
+    text "Attackers might be trying to steal your information from <host> (for example, passwords, messages, or credit cards)."
+    text "NET::ERR_CERT_AUTHORITY_INVALID"
+    link "Hide advanced"
+    text "This server could not prove that it is <host>; its security certificate is not trusted by your computer's operating system."
+    text "This may be caused by a misconfiguration or an attacker intercepting your connection."
+    link "Continue to <host> (unsafe)"
+    button "Back to safety"
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted

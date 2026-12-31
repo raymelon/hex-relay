@@ -1,0 +1,37 @@
+@device 760x600
+@look clean dark
+@accent cyan
+@title "Hex Relay Setup"
+@flow setup setup-success
+
+screen setup "Setup"
+  stack pad=24 gap=12
+    h1 "Hex Relay Setup"
+    text "Install the host relay, tray app, and pairing tools on this Windows PC."
+    card
+      stack pad=16 gap=10
+        input "Host address on this local network" placeholder="<detected LAN address>"
+        row gap=12
+          input "Port" placeholder="7443 or custom port" w=200
+          input "Hex discovery file" placeholder="C:\\Users\\you\\AppData\\Roaming\\hex\\local-api.json"
+        checkbox "Create a desktop shortcut" checked
+        text "Installs for the current Windows user. Node.js must already be installed."
+        text "Reinstalling keeps existing pairing data and restarts the relay."
+    row gap=12 justify=end
+      button "Install" primary
+      button "Cancel"
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen setup-success "Installed"
+  stack pad=24 gap=12
+    h1 "Hex Relay Setup"
+    text "Install the host relay, tray app, and pairing tools on this Windows PC."
+    card
+      stack pad=16 gap=10
+        h2 "Hex Relay is installed and running."
+        text "Pair a device from the Hex Relay tray icon."
+        text "Installer-owned certificate, configuration and tray tools are ready."
+    row gap=12 justify=end
+      button "Pair a device"
+      button "Finish" primary
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted

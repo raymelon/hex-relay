@@ -1,0 +1,15 @@
+{
+  "name": "hex-relay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Small authenticated LAN relay for a local Hex instance",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test"
+  },
+  "dependencies": {}
+}

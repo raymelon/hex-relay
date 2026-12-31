@@ -1,0 +1,42 @@
+@device 760x700
+@look clean dark
+@accent cyan
+@title "Orca - OpenAI-compatible provider"
+@flow provider-dialog ready-to-dictate
+
+screen provider-dialog "Provider dialog"
+  stack pad=24 gap=10
+    h1 "OpenAI-compatible provider"
+    text "Audio goes to this service only while the OpenAI-compatible model is selected. It works with Groq, Mistral, OpenAI and local servers."
+    card
+      stack pad=16 gap=10
+        input "Base URL" placeholder="https://<host>:<port>/v1"
+        input "Model" placeholder="parakeet_unified_en"
+        input "API Key" placeholder="•••••••••••••••••••••••••••••••••••••••••••"
+        text "Paste the API key shown once after pairing. It is stored locally by Orca."
+        row justify=end
+          button "Save" primary
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen ready-to-dictate "Ready"
+  stack pad=24 gap=10
+    h1 "Voice"
+    card
+      stack pad=16 gap=8
+        row justify=between
+          text "Dictation"
+          toggle "Dictation" on
+        text tone=good "Press your shortcut in any pane."
+    card
+      stack pad=16 gap=8
+        h2 "Speech model — Cloud"
+        row justify=between
+          row gap=8
+            text "OpenAI-compatible"
+            badge "In use" tone=good
+          text "Ready"
+        row justify=between
+          text "OpenAI-compatible provider  •  Connected"
+          button "Edit"
+    text "Speak. This PC sends audio through the paired API key to Hex Relay on the host, then to Hex for transcription."
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted

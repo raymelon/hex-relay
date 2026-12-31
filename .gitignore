@@ -1,0 +1,7 @@
+.runtime/
+.internal/
+icon-previews/
+tray-rs/target/
+node_modules/
+*.log
+Thumbs.db

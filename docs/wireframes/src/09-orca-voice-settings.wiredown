@@ -1,0 +1,89 @@
+@device 1180x900 fit
+@look clean dark
+@accent cyan
+@title "Orca Settings - Voice"
+@flow voice-cloud voice-ready
+
+screen voice-cloud "Voice - Cloud not set up"
+  row gap=18
+    card w=190
+      stack pad=14 gap=6
+        h3 "Settings"
+        text "General"
+        text "Appearance"
+        button "Voice" primary
+        text "Shortcuts"
+        text "Agents"
+        text "Computer Use"
+    stack gap=10
+      h1 "Voice"
+      card
+        stack pad=16 gap=8
+          row justify=between
+            text "Dictation"
+            toggle "Dictation" on
+          row justify=between
+            text "Shortcut"
+            button "Change"
+          row justify=between
+            text "Mode"
+            text "Auto | Hold | Toggle"
+          text "Press your shortcut in any pane."
+      card
+        stack pad=16 gap=10
+          h2 "Speech model"
+          row gap=8
+            button "On this computer"
+            button "Cloud" primary
+          text "Model | Quality"
+          row justify=between
+            text "OpenAI-compatible"
+            button "Set up" primary
+          text "Cloud models run on the provider's servers, so nothing stays loaded here."
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen voice-ready "Voice - OpenAI-compatible in use"
+  row gap=18
+    card w=190
+      stack pad=14 gap=6
+        h3 "Settings"
+        text "General"
+        text "Appearance"
+        button "Voice" primary
+        text "Shortcuts"
+        text "Agents"
+        text "Computer Use"
+    stack gap=10
+      h1 "Voice"
+      card
+        stack pad=16 gap=8
+          row justify=between
+            text "Dictation"
+            toggle "Dictation" on
+          row justify=between
+            text "Shortcut"
+            button "Change"
+          text "Press your shortcut in any pane."
+      card
+        stack pad=16 gap=10
+          h2 "Speech model"
+          row gap=8
+            button "On this computer"
+            button "Cloud" primary
+          text "Model | Quality"
+          row justify=between
+            row gap=8
+              text "OpenAI-compatible"
+              badge "In use" tone=good
+            text "Not measured"
+          divider
+          row justify=between
+            stack gap=2
+              row gap=8
+                text "OpenAI-compatible provider"
+                badge "Connected" tone=good
+              text "Base URL and model saved for the OpenAI-compatible model."
+            row gap=8
+              button "Edit"
+          text "Sends your audio to the service you set up."
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted

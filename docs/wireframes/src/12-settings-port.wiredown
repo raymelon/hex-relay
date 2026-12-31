@@ -1,0 +1,35 @@
+@device 680x500
+@look clean dark
+@accent cyan
+@title "Hex Relay - Settings"
+@flow current saved
+
+screen current "Current port"
+  stack pad=24 gap=10
+    h1 "CONNECTION SETTINGS"
+    text "Change the host port used by Hex Relay. The client Base URL must use the same port."
+    card
+      stack pad=16 gap=10
+        input "Listening port" placeholder="7443 or custom port"
+        input "Current pairing address" placeholder="https://<host>:<port>/pair"
+        text "Saving may ask for administrator approval to add the required Private firewall rule. Existing external rules are never removed."
+    text "Ready."
+    row gap=10
+      button "Save" primary
+      button "Close"
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen saved "Custom port saved"
+  stack pad=24 gap=10
+    h1 "CONNECTION SETTINGS"
+    text "Change the host port used by Hex Relay. The client Base URL must use the same port."
+    card
+      stack pad=16 gap=10
+        input "Listening port" placeholder="9443 (example custom port)"
+        input "Current pairing address" placeholder="https://<host>:9443/pair"
+        text "Saving may ask for administrator approval to add the required Private firewall rule. Existing external rules are never removed."
+    text tone=good "Relay restarted on port 9443. Update paired devices to use https://<host>:9443/v1 for the OpenAI-compatible Base URL."
+    row gap=10
+      button "Save" primary
+      button "Close"
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted

@@ -1,0 +1,50 @@
+@device 760x980 fit
+@look clean dark
+@accent cyan
+@title "Hex Relay - Pair Device"
+@flow enter approve trust-key
+
+screen enter "Pair this device"
+  stack pad=24 gap=10
+    h1 "Pair this device"
+    text "Enter the short code shown in the Hex Relay tray on the host. After you approve on the host, follow the two steps below in order."
+    card
+      stack pad=16 gap=10
+        input "Pairing code" placeholder="H7K-42Q"
+        input "Device name" placeholder="Windows PC"
+        row gap=10 justify=end
+          button "Pair" primary
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen approve "Waiting for approval"
+  stack pad=24 gap=10
+    h1 "Pair this device"
+    text "Enter the short code shown in the Hex Relay tray on the host. After you approve on the host, follow the two steps below in order."
+    card
+      stack pad=16 gap=10
+        input "Pairing code" placeholder="H7K42Q"
+        input "Device name" placeholder="Windows PC"
+        row gap=10 justify=end
+          button "Pair" disabled
+        text "Waiting for approval on the host..."
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen trust-key "Paired - trust first, then copy key"
+  stack pad=24 gap=10
+    h1 "Pair this device"
+    text tone=good "Paired. First complete Step 1 below. Then copy the API key in Step 2; it is shown only once."
+    card
+      stack pad=16 gap=8
+        h2 "Step 1 — Trust the host certificate on this device"
+        button "Download host certificate" primary
+        text "1. Open the downloaded hex-relay.crt and click Install Certificate."
+        text "2. Choose Current User, then click Next."
+        text tone=bad "3. Do not leave the default “Automatically select the certificate store”. It installs into the wrong store and Orca will still fail."
+        text "4. Choose Place all certificates in the following store, click Browse, select Trusted Root Certification Authorities, then click OK."
+        text "5. Click Next → Finish → Yes. Return to this page without closing or refreshing it."
+    card
+      stack pad=16 gap=8
+        h2 "Step 2 — Copy the API key into Orca"
+        text "•••••••••••••••••••••••••••••••••••••••••••"
+        button "Copy API key" primary
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted

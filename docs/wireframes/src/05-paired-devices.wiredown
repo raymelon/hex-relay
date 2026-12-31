@@ -1,0 +1,32 @@
+@device 760x520
+@look clean dark
+@accent cyan
+@title "Hex Relay - Paired Devices"
+@flow empty devices
+
+screen empty "No devices yet"
+  stack pad=24 gap=10
+    h1 "PAIRED DEVICES"
+    text "Each row is one trusted computer. Pairing the same computer again updates its existing row."
+    card
+      stack pad=24 gap=10 align=center
+        h2 "No devices paired yet."
+        text "Use Pair Device... from the Hex Relay tray menu when you are ready to add one."
+    row gap=12 justify=end
+      button "Revoke selected device" disabled
+      button "Pair a new device" primary
+      button "Close"
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen devices "One trusted computer"
+  stack pad=24 gap=10
+    h1 "PAIRED DEVICES"
+    text "Each row is one trusted computer. Pairing the same computer again updates its existing row."
+    table cols="Device, Status, Paired, Last used"
+      tr "Windows PC" "Trusted" "2026-12-30 00:20" "2026-12-30 00:30"
+    text "1 paired device."
+    row gap=12 justify=end
+      button "Revoke selected device" disabled
+      button "Pair a new device" primary
+      button "Close"
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted

@@ -1,0 +1,83 @@
+@device 780x680
+@look clean
+@accent cyan
+@title "Windows certificate trust wizard"
+@flow open welcome store finish security
+
+screen open "Certificate"
+  stack pad=24 gap=10
+    h1 "Certificate"
+    text "General | Details | Certification Path"
+    card
+      stack pad=16 gap=8
+        h2 "Certificate Information"
+        text "Issued to: hex-relay.local"
+        text "Issued by: hex-relay.local"
+        text "Valid from: <issue date> to <expiry date>"
+        text "This certificate is intended for: Secure Server Authentication"
+    row gap=10 justify=end
+      button "Install Certificate..." primary
+      button "Close"
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen welcome "Import Wizard"
+  stack pad=24 gap=10
+    h1 "Certificate Import Wizard"
+    card
+      stack pad=20 gap=10
+        h2 "Welcome to the Certificate Import Wizard"
+        text "This wizard helps you copy certificates, certificate trust lists, and certificate revocation lists from your disk to a certificate store."
+        text "A certificate, which is issued by a certification authority, is a confirmation of your identity and contains information used to protect data or to establish secure network connections."
+    row gap=10 justify=end
+      button "Back" disabled
+      button "Next" primary
+      button "Cancel"
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen store "Choose the correct store"
+  stack pad=24 gap=10
+    h1 "Certificate Import Wizard"
+    card
+      stack pad=20 gap=8
+        h2 "Certificate Store"
+        text "Certificate stores are system areas where certificates are kept."
+        text "Select the certificate store where you want the certificate stored:"
+        radio "Automatically select the certificate store based on the type of certificate"
+        text tone=bad "DEFAULT IS WRONG FOR THIS CERTIFICATE. It goes to Intermediate Certification Authorities and Orca still fails."
+        radio "Place all certificates in the following store" checked
+        input "Certificate store" placeholder="Trusted Root Certification Authorities"
+        button "Browse..."
+    row gap=10 justify=end
+      button "Back"
+      button "Next" primary
+      button "Cancel"
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen finish "Finish import"
+  stack pad=24 gap=10
+    h1 "Certificate Import Wizard"
+    card
+      stack pad=20 gap=8
+        h2 "Completing the Certificate Import Wizard"
+        text "You are about to install this certificate in the following store:"
+        text "Trusted Root Certification Authorities"
+        text "Click Finish to complete the import."
+    row gap=10 justify=end
+      button "Back"
+      button "Finish" primary
+      button "Cancel"
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen security "Security Warning"
+  stack pad=24 gap=10
+    h1 "Security Warning"
+    card
+      stack pad=20 gap=8
+        h2 "You are about to install a certificate from a certification authority (CA) claiming to represent: hex-relay.local"
+        text "Certificate issued to: hex-relay.local"
+        text "Certificate issued by: hex-relay.local"
+        text "Windows cannot verify that the certificate actually comes from this CA. Only install if you trust the source."
+        row gap=10 justify=end
+          button "No"
+          button "Yes" primary
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted

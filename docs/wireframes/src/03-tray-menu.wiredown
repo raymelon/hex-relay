@@ -1,0 +1,67 @@
+@device 620x620
+@look clean dark
+@accent cyan
+@title "Hex Relay tray menu"
+@flow tray-first-run tray-paired
+
+screen tray-first-run "First run"
+  stack pad=22 gap=10
+    text "Taskbar notification area — first run" muted
+    card
+      stack pad=10 gap=4
+        text "Hex Relay - Unofficial/custom app for OpenCode Hex Dictation..."
+        text "Hex Relay status: running"
+        divider
+        text "Start Relay" muted
+        text "Stop Relay" muted
+        text "Restart Relay"
+        text "Icon style..."
+        button "Pair Device..." primary
+        text "Paired Devices..." muted
+        text "Settings..."
+        divider
+        text "Open Logs Folder"
+        text "Exit (stops relay)"
+    card
+      stack pad=10 gap=6
+        text "Windows taskbar notification area — wireframe illustration"
+        row gap=10 align=center
+          text "⌃"
+          text "◉"
+          text "Wi-Fi"
+          text "100%"
+          badge "Hex Relay ●" tone=bad
+          text "12:30"
+        text "Hover tooltip: Hex Relay | Setup needed - no device paired"
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen tray-paired "Paired"
+  stack pad=22 gap=10
+    text "Taskbar notification area — device paired" muted
+    card
+      stack pad=10 gap=4
+        text "Hex Relay - Unofficial/custom app for OpenCode Hex Dictation..."
+        text "Hex Relay status: running"
+        divider
+        text "Start Relay" muted
+        text "Stop Relay"
+        text "Restart Relay"
+        text "Icon style..."
+        button "Pair Device..." primary
+        button "Paired Devices..."
+        button "Settings..."
+        divider
+        text "Open Logs Folder"
+        text "Exit (stops relay)"
+    card
+      stack pad=10 gap=6
+        text "Windows taskbar notification area — wireframe illustration"
+        row gap=10 align=center
+          text "⌃"
+          text "◉"
+          text "Wi-Fi"
+          text "100%"
+          badge "Hex Relay ●" tone=good
+          text "12:30"
+        text "Hover tooltip: running | Hex: present (1 pid)"
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted

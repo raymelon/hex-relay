@@ -1,0 +1,51 @@
+@device 720x560
+@look clean dark
+@accent cyan
+@title "Uninstall Hex Relay"
+@flow confirm progress done
+
+screen confirm "Uninstall"
+  stack pad=24 gap=12
+    h1 "Uninstall Hex Relay"
+    text "Remove Hex Relay from this host PC."
+    card
+      stack pad=16 gap=8
+        h2 "Removed from this host"
+        text "• Tray app and relay process"
+        text "• Certificate, private key, config and paired-device records"
+        text "• Runtime binaries, backups and autostart entry"
+        text "• Installer-owned firewall rule, if any"
+        text "• Hex Relay desktop shortcut, if present"
+        text "Kept: logs, source and installer files."
+        text "Paired client PCs are not modified remotely."
+    row gap=12
+      button "Uninstall" primary
+      button "Cancel"
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen progress "Uninstalling"
+  stack pad=24 gap=12
+    h1 "Uninstall Hex Relay"
+    text "Remove Hex Relay from this host PC."
+    card
+      stack pad=16 gap=10
+        h2 "Uninstalling Hex Relay..."
+        text "Stopping tray and relay. Removing certificate, config, device records, binaries and shortcut."
+        text "Please wait..."
+    row gap=12
+      button "Uninstall" disabled
+      button "Cancel" disabled
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen done "Complete"
+  stack pad=24 gap=12
+    h1 "Uninstall Hex Relay"
+    text "Remove Hex Relay from this host PC."
+    card
+      stack pad=16 gap=10
+        h2 "Uninstall complete."
+        text "Hex Relay was removed from this host PC. Logs were kept."
+        text "Paired client certificates and API keys are not removed remotely."
+    row gap=12 justify=end
+      button "Close" primary
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted

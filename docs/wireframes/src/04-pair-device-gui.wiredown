@@ -1,0 +1,44 @@
+@device 660x720
+@look clean dark
+@accent cyan
+@title "Hex Relay - Pair Device"
+@flow waiting approval
+
+screen waiting "Waiting for device"
+  stack pad=24 gap=8
+    h1 "HEX RELAY"
+    text "Pair a device on your local network"
+    text "PAIRING CODE"
+    h1 "H7K-42Q"
+    text "Code refreshes in 9:42 - this window stays open"
+    text "On the device being paired, open this address in a web browser:"
+    input "Pairing address" placeholder="https://<host>:<port>/pair"
+    row gap=10
+      button "Copy address"
+    text "Use https:// exactly - http:// will not work on this port."
+    text "Enter the code in the browser, then approve the device here."
+    text "This window stays open and replaces the code automatically."
+    text "Waiting for a device..."
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted
+
+screen approval "Approval requested"
+  stack pad=24 gap=8
+    h1 "HEX RELAY"
+    text "Pair a device on your local network"
+    text "PAIRING CODE"
+    h1 "H7K-42Q"
+    text "Code refreshes in 9:37 - this window stays open"
+    card
+      stack pad=12 gap=8
+        h2 "Allow \"Windows PC\" to pair with this host?"
+        row gap=10
+          button "Allow" primary
+          button "Deny"
+        text "Device is requesting approval."
+    text "On the device being paired, open this address in a web browser:"
+    input "Pairing address" placeholder="https://<host>:<port>/pair"
+    row gap=10
+      button "Copy address"
+    text "Use https:// exactly - http:// will not work on this port."
+    text "Waiting for a device..."
+  text "Wireframe — closely follows the real UI layout and labels; colors, fonts, icons and native Windows/Edge chrome may differ." muted

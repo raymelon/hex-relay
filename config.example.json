@@ -1,0 +1,16 @@
+{
+  "listen": { "host": "0.0.0.0", "port": 7443 },
+  "tls": { "certFile": "cert.pem", "keyFile": "key.pem" },
+  "hexDiscoveryFile": "../replace-with-path-to-hex-discovery.json",
+  "devices": [
+    {
+      "id": "replace-device-id",
+      "tokenSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "enabled": true
+    }
+  ],
+  "allowedModels": ["parakeet_unified_en"],
+  "cors": { "allowedOrigins": [] },
+  "limits": { "uploadTimeoutMs": 30000, "audioChunkTimeoutMs": 5000 }
+}
+
