@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/vortex-app-icon.png" alt="Hex Relay app icon" width="160"></p>
+
 # Hex Relay
 
 Hex Relay lets another Windows PC use **Hex** dictation on your host PC over your local network. The host keeps Hex local; the client gets a per-device API key and sends audio through an HTTPS relay.
@@ -325,4 +327,10 @@ cargo test --manifest-path tray-rs\Cargo.toml
 powershell -ExecutionPolicy Bypass -File scripts\test-scripts.ps1
 ```
 
-Wireframes are reproducible from `docs/wireframes/src/*.wiredown` with wiredown `0.3.0`; rendered SVGs live in `docs/wireframes/svg/`.
+Wireframes are reproducible from `docs/wireframes/src/*.wiredown` with wiredown `0.3.0`:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\render-wireframes.ps1
+```
+
+Rendered SVGs live in `docs/wireframes/svg/`. The render script also gives light-style wireframes an explicit white canvas and dark foreground so they stay readable when GitHub is in dark mode; dark-style wireframes already carry their own dark canvas and light foreground.
