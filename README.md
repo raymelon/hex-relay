@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/vortex-app-icon.png" alt="Hex Relay app icon" width="160"></p>
+<p align="center"><img src="assets/hex-relay-icon.png" alt="Hex Relay app icon" width="160"></p>
 
 # Hex Relay
 
